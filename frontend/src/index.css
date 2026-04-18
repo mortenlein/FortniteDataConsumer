@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=Teko:wght@400;700&display=swap');
+
+:root {
+  font-family: 'Teko', sans-serif;
+  line-height: 1.2;
+  font-weight: 700;
+  color-scheme: light dark;
+  color: white;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: transparent;
+}
+
+* {
+  box-sizing: border-box;
+  text-transform: uppercase;
+}
+
+.text-shadow {
+  text-shadow: 2px 2px 0px rgba(0, 0, 0, 1), 
+               -1px -1px 0px rgba(0, 0, 0, 1),
+               1px -1px 0px rgba(0, 0, 0, 1),
+               -1px 1px 0px rgba(0, 0, 0, 1);
+}
+
+.overlay-container {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  padding: 40px;
+}
+
+/* Match Header */
+.match-header-container {
+  position: fixed;
+  top: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 32px;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(12px);
+  padding: 16px 40px;
+  border-radius: 12px;
+  border-bottom: 4px solid #facc15;
+}
+
+.header-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.stat-label {
+  color: #facc15;
+  font-size: 14px;
+  letter-spacing: 0.1em;
+}
+
+.stat-value-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.stat-value {
+  font-size: 48px;
+  font-weight: 700;
+}
+
+.stat-icon {
+  color: white;
+}
+
+.stat-icon.storm {
+  color: #60a5fa;
+}
+
+.header-divider {
+  width: 1px;
+  height: 48px;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Kill Feed */
+.kill-feed-container {
+  position: fixed;
+  top: 40px;
+  right: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-end;
+  max-height: 80vh;
+  width: 400px;
+  overflow: hidden;
+}
+
+.kill-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(8px);
+  padding: 12px;
+  border-radius: 8px 0 0 8px;
+  border-right: 4px solid #dc2626;
+  width: 100%;
+}
+
+.kill-icon-bg {
+  background: #dc2626;
+  padding: 8px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.kill-details {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.attacker-name {
+  color: #facc15;
+}
+
+.kill-action {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 14px;
+  margin: 0 8px;
+}
+
+.victim-name {
+  color: white;
+}
